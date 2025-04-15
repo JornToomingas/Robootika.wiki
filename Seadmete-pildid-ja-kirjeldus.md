@@ -17,7 +17,7 @@ LCD ekraan kuvab pilti.
 
 
 ### Takistid
-Takisti takistab liigset elektrivoolu. Ühik on oom (Ω/oom/ohm)
+Takisti takistab liigset elektrivoolu. Ühik on oom (Ω/oom/ohm).
 ![image](https://github.com/user-attachments/assets/01e03f90-50e7-4a72-ba2c-4b9a8492dea9)
 ![20250415_094741](https://github.com/user-attachments/assets/6dd38cc3-fd59-40e7-b998-53fe27630491)
 
@@ -29,7 +29,7 @@ Väike kõristi mis teeb häält olenevalt voolust mis läbib selle.
 
 
 ### Pushbutton (Nupp)
-Lihtne nupp mis laseb või ei lase voolu läbi
+Lihtne nupp mis laseb või ei lase voolu läbi.
 ![image](https://github.com/user-attachments/assets/1ad21900-8ffe-4222-82cc-18bf1fadf8ad)
 ![20250415_104034](https://github.com/user-attachments/assets/b171a1ed-081e-4814-bf9f-1d48244ce3be)
 
@@ -41,13 +41,13 @@ Transistor on elektriahelate lülitamiseks ja elektrisignaalide võimendamiseks.
 
 
 ### Kaldeandur
-Kaldeandur 
+Kaldeandur mõõdab kallet ja sellepealt võib muuda elektrivoolu.
 ![image](https://github.com/user-attachments/assets/211b7863-6b5f-4f90-9e23-8e6316de87fd)
 ![20250415_104018](https://github.com/user-attachments/assets/6eb640c3-77b3-42df-be41-30679b2844a4)
 
 
 ### Temperatuuri andur
-Temperatuuri andur muudab elektrisignaali temperatuuri võimel
+Temperatuuri andur muudab elektrisignaali temperatuuri võimel.
 ![image](https://github.com/user-attachments/assets/719fa92f-6c3d-4404-a3bb-bff3529e462e)
 ![20250415_103919](https://github.com/user-attachments/assets/66c8e347-a6d6-46cc-9844-457e9b21ae8a)
 
@@ -59,13 +59,13 @@ Muuttakisti on takisti mille väärtus on muudetav.
 
 
 ### Diood
-
+Diood võimaldab elektril voolata ainult ühes suunas.
 ![image](https://github.com/user-attachments/assets/cfe0cbb0-f86d-4015-83c5-4d6d42273bc5)
 ![20250415_104024](https://github.com/user-attachments/assets/2d4c6808-f2ae-40c8-acf4-24f342241013)
 
 
 ### LED 
-LED ehk Light Emitting Diode on väike tuluke millega saab valgust.
+LED (Light Emitting Diode) on väike tuluke millega saab valgust eraldada.
 ![image](https://github.com/user-attachments/assets/ec266585-501d-4209-8028-d9987a07d401)
 ![20250415_103735](https://github.com/user-attachments/assets/8deabfce-8fa0-4e36-8f0c-7ddd9a0c39ad)
 
