@@ -1,5 +1,5 @@
 ### Arduino Uno R3
-Arduino r3 on mikrokontroller millega saab teha paljusi riistvara projekte.
+Arduino r3 on mikrokontroller ,mis juhib seadmeid ja protsesse, täites ülesandeid.
 ![image](https://github.com/user-attachments/assets/bdc5c69f-a58a-4b6a-b25d-b4b9ceb0a50f)
 ![20250415_094837](https://github.com/user-attachments/assets/89ecd6c8-ef7e-4fdf-aa6a-68e9d7226da7)
 
